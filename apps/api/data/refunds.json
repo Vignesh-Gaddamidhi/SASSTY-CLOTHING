@@ -1,0 +1,34 @@
+[
+  {
+    "id": "RFD-625241",
+    "refundNumber": "RFD-625241",
+    "rmaNumber": "RMA-SST-625184",
+    "orderId": "SST-ORD-624773",
+    "customerEmail": "audit.1786717624733@sassty.com",
+    "amount": 2499,
+    "refundDestination": "STORE_WALLET",
+    "itemCondition": "SELLABLE",
+    "itemsRestocked": true,
+    "restockedUnits": 0,
+    "status": "COMPLETED",
+    "gatewayTxId": "RFD-GATEWAY-5241",
+    "notes": "Automated Audit Runner: Returned item in unworn condition. Restocked.",
+    "createdAt": "2026-08-14T14:27:05.241Z"
+  },
+  {
+    "id": "RFD-529043",
+    "refundNumber": "RFD-529043",
+    "rmaNumber": "RMA-SST-529028",
+    "orderId": "SST-ORD-528713",
+    "customerEmail": "audit.1786717528710@sassty.com",
+    "amount": 2499,
+    "refundDestination": "STORE_WALLET",
+    "itemCondition": "SELLABLE",
+    "itemsRestocked": true,
+    "restockedUnits": 0,
+    "status": "COMPLETED",
+    "gatewayTxId": "RFD-GATEWAY-9043",
+    "notes": "Automated Audit Runner: Returned item in unworn condition. Restocked.",
+    "createdAt": "2026-08-14T14:25:29.043Z"
+  }
+]

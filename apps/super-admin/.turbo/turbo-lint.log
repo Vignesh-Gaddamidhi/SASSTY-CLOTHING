@@ -1,0 +1,7 @@
+
+> @sassty/super-admin@0.1.0 lint C:\Users\dell\SASSTY-CLOTHING\apps\super-admin
+> next lint
+
+
+ ⚠ The Next.js plugin was not detected in your ESLint configuration. See https://nextjs.org/docs/basic-features/eslint#migrating-existing-config
+✔ No ESLint warnings or errors

@@ -1,0 +1,37 @@
+[
+  {
+    "id": "cat-1786697924159",
+    "name": "Heavyweight Denim Jackets",
+    "slug": "heavyweight-denim-jackets",
+    "parentId": null,
+    "description": "Curated SASSTY Menswear category."
+  },
+  {
+    "id": "cat-1",
+    "name": "Drop Shoulder Tees",
+    "slug": "drop-shoulder-tees",
+    "parentId": null,
+    "description": "Oversized 320 GSM French terry tees."
+  },
+  {
+    "id": "cat-2",
+    "name": "Shirts",
+    "slug": "shirts",
+    "parentId": null,
+    "description": "Pique polo & oxford button-down shirts."
+  },
+  {
+    "id": "cat-3",
+    "name": "Cargo & Pants",
+    "slug": "cargo-pants",
+    "parentId": null,
+    "description": "Tactical cargo trousers and relaxed trousers."
+  },
+  {
+    "id": "cat-4",
+    "name": "Hoodies & Jackets",
+    "slug": "hoodies-jackets",
+    "parentId": null,
+    "description": "Heavyweight 450 GSM winter outerwear."
+  }
+]

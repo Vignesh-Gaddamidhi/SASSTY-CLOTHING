@@ -1,0 +1,780 @@
+[
+  {
+    "id": "SST-320GSM-2026",
+    "title": "320 GSM French Terry Drop Shoulder Tee",
+    "slug": "320-gsm-french-terry-drop-shoulder-tee",
+    "sku": "SST-320GSM-2026",
+    "brand": "ATELIER SASSTY",
+    "category": "Drop Shoulder Tees",
+    "price": 2499,
+    "originalPrice": 2999,
+    "taxRate": 18,
+    "costPerItem": 1000,
+    "stock": 50,
+    "status": "PUBLISHED",
+    "image": "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?w=800&q=80",
+    "images": ["https://images.unsplash.com/photo-1521572267360-ee0c2909d518?w=800&q=80"],
+    "description": "Premium high-density fabric crafted for SASSTY MENSWEAR.",
+    "fabricComposition": "100% Combed French Terry Cotton",
+    "fitType": "Tailored Drop Shoulder Street Fit",
+    "gsmWeight": "320",
+    "countryOfOrigin": "India",
+    "details": [
+      "100% Combed French Terry Cotton",
+      "Tailored Drop Shoulder Street Fit",
+      "320 GSM Fabric Weight"
+    ],
+    "sizes": ["S", "M", "L", "XL", "XXL"],
+    "createdAt": "2026-08-14T09:11:17.838Z"
+  },
+  {
+    "id": "mens-001",
+    "title": "320 GSM Heavyweight Drop Shoulder Tee - Washed Black",
+    "sku": "SST-TEE-320-BLK",
+    "brand": "SASSTY STREET",
+    "category": "Drop Shoulder Tees",
+    "price": 1,
+    "originalPrice": 1,
+    "stock": 50,
+    "status": "PUBLISHED",
+    "image": "https://cpimg.tistatic.com/09902589/b/4/Mens-Printed-Oversized-Drop-Shoulder-T-Shirt..jpg",
+    "images": [
+      "https://cpimg.tistatic.com/09902589/b/4/Mens-Printed-Oversized-Drop-Shoulder-T-Shirt..jpg",
+      "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?q=80&w=800&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1507679799987-c73779587ccf?q=80&w=800&auto=format&fit=crop"
+    ],
+    "description": "Premium 100% combed cotton crafted exclusively for SASSTY MENSWEAR.",
+    "details": [
+      "100% Certified High-Density Fabric",
+      "Tailored Fit for Men",
+      "Pre-shrunk & Color-Fast",
+      "Machine Wash Cold"
+    ],
+    "sizes": ["S", "M", "L", "XL", "XXL"]
+  },
+  {
+    "id": "mens-002",
+    "title": "320 GSM Heavyweight Drop Shoulder Tee - Sage Green",
+    "sku": "SST-TEE-320-SGE",
+    "brand": "SASSTY STREET",
+    "category": "Drop Shoulder Tees",
+    "price": 1499,
+    "originalPrice": 1799,
+    "stock": 50,
+    "status": "PUBLISHED",
+    "image": "https://assets.myntassets.com/h_1440,q_75,w_1080/v1/assets/images/18126750/2025/4/11/c97b60a1-910b-4d77-b221-7af3907b39541744366624891-Dennis-Lingo-Men-Green-Slim-Fit-Striped-Casual-Shirt-3341744-1.jpg",
+    "images": [
+      "https://assets.myntassets.com/h_1440,q_75,w_1080/v1/assets/images/18126750/2025/4/11/c97b60a1-910b-4d77-b221-7af3907b39541744366624891-Dennis-Lingo-Men-Green-Slim-Fit-Striped-Casual-Shirt-3341744-1.jpg",
+      "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?q=80&w=800&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1507679799987-c73779587ccf?q=80&w=800&auto=format&fit=crop"
+    ],
+    "description": "Premium 100% combed cotton crafted exclusively for SASSTY MENSWEAR.",
+    "details": [
+      "100% Certified High-Density Fabric",
+      "Tailored Fit for Men",
+      "Pre-shrunk & Color-Fast",
+      "Machine Wash Cold"
+    ],
+    "sizes": ["S", "M", "L", "XL", "XXL"]
+  },
+  {
+    "id": "mens-003",
+    "title": "320 GSM Heavyweight Drop Shoulder Tee - Off White",
+    "sku": "SST-TEE-320-WHT",
+    "brand": "SASSTY STREET",
+    "category": "Drop Shoulder Tees",
+    "price": 1499,
+    "originalPrice": 1799,
+    "stock": 50,
+    "status": "PUBLISHED",
+    "image": "http://ministerwhite.com/cdn/shop/files/56_7ece9596-5eea-4367-a130-fea308a93b47.jpg?v=1754914385",
+    "images": [
+      "http://ministerwhite.com/cdn/shop/files/56_7ece9596-5eea-4367-a130-fea308a93b47.jpg?v=1754914385",
+      "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?q=80&w=800&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1507679799987-c73779587ccf?q=80&w=800&auto=format&fit=crop"
+    ],
+    "description": "Premium 100% combed cotton crafted exclusively for SASSTY MENSWEAR.",
+    "details": [
+      "100% Certified High-Density Fabric",
+      "Tailored Fit for Men",
+      "Pre-shrunk & Color-Fast",
+      "Machine Wash Cold"
+    ],
+    "sizes": ["S", "M", "L", "XL", "XXL"]
+  },
+  {
+    "id": "mens-004",
+    "title": "Minimalist Acid Wash Street Oversized Tee - Charcoal",
+    "sku": "SST-TEE-ACD-CHR",
+    "brand": "SASSTY STREET",
+    "category": "Drop Shoulder Tees",
+    "price": 1699,
+    "originalPrice": 2039,
+    "stock": 50,
+    "status": "PUBLISHED",
+    "image": "https://fastfashion.co.in/wp-content/uploads/2024/04/acid-wash-black-color-oversize-t-shirt-1-2-scaled.jpg",
+    "images": [
+      "https://fastfashion.co.in/wp-content/uploads/2024/04/acid-wash-black-color-oversize-t-shirt-1-2-scaled.jpg",
+      "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?q=80&w=800&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1507679799987-c73779587ccf?q=80&w=800&auto=format&fit=crop"
+    ],
+    "description": "Premium 100% combed cotton crafted exclusively for SASSTY MENSWEAR.",
+    "details": [
+      "100% Certified High-Density Fabric",
+      "Tailored Fit for Men",
+      "Pre-shrunk & Color-Fast",
+      "Machine Wash Cold"
+    ],
+    "sizes": ["S", "M", "L", "XL", "XXL"]
+  },
+  {
+    "id": "mens-005",
+    "title": "Essential Pure Combed Cotton Round Neck Tee - Navy Blue",
+    "sku": "SST-TEE-RND-NAV",
+    "brand": "SASSTY BASIC",
+    "category": "Round Neck Tees",
+    "price": 999,
+    "originalPrice": 1199,
+    "stock": 50,
+    "status": "PUBLISHED",
+    "image": "https://veirdo.in/cdn/shop/files/Artboard5_52.jpg?v=1763375976",
+    "images": [
+      "https://veirdo.in/cdn/shop/files/Artboard5_52.jpg?v=1763375976",
+      "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?q=80&w=800&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1507679799987-c73779587ccf?q=80&w=800&auto=format&fit=crop"
+    ],
+    "description": "Premium 100% combed cotton crafted exclusively for SASSTY MENSWEAR.",
+    "details": [
+      "100% Certified High-Density Fabric",
+      "Tailored Fit for Men",
+      "Pre-shrunk & Color-Fast",
+      "Machine Wash Cold"
+    ],
+    "sizes": ["S", "M", "L", "XL", "XXL"]
+  },
+  {
+    "id": "mens-006",
+    "title": "Essential Pure Combed Cotton Round Neck Tee - Olive Green",
+    "sku": "SST-TEE-RND-OLV",
+    "brand": "SASSTY BASIC",
+    "category": "Round Neck Tees",
+    "price": 999,
+    "originalPrice": 1199,
+    "stock": 50,
+    "status": "PUBLISHED",
+    "image": "https://images-static.nykaa.com/media/catalog/product/d/2/d2338a3ST272308_1.jpg?tr=w-500",
+    "images": [
+      "https://images-static.nykaa.com/media/catalog/product/d/2/d2338a3ST272308_1.jpg?tr=w-500",
+      "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?q=80&w=800&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1507679799987-c73779587ccf?q=80&w=800&auto=format&fit=crop"
+    ],
+    "description": "Premium 100% combed cotton crafted exclusively for SASSTY MENSWEAR.",
+    "details": [
+      "100% Certified High-Density Fabric",
+      "Tailored Fit for Men",
+      "Pre-shrunk & Color-Fast",
+      "Machine Wash Cold"
+    ],
+    "sizes": ["S", "M", "L", "XL", "XXL"]
+  },
+  {
+    "id": "mens-007",
+    "title": "Essential Pure Combed Cotton Round Neck Tee - Burgundy Red",
+    "sku": "SST-TEE-RND-BRG",
+    "brand": "SASSTY BASIC",
+    "category": "Round Neck Tees",
+    "price": 999,
+    "originalPrice": 1199,
+    "stock": 50,
+    "status": "PUBLISHED",
+    "image": "https://cahoot.in/cdn/shop/files/CSMSSRT9582_1_6b939591-cc86-420e-ae70-8645763f930d.jpg?v=1750336781&width=800",
+    "images": [
+      "https://cahoot.in/cdn/shop/files/CSMSSRT9582_1_6b939591-cc86-420e-ae70-8645763f930d.jpg?v=1750336781&width=800",
+      "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?q=80&w=800&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1507679799987-c73779587ccf?q=80&w=800&auto=format&fit=crop"
+    ],
+    "description": "Premium 100% combed cotton crafted exclusively for SASSTY MENSWEAR.",
+    "details": [
+      "100% Certified High-Density Fabric",
+      "Tailored Fit for Men",
+      "Pre-shrunk & Color-Fast",
+      "Machine Wash Cold"
+    ],
+    "sizes": ["S", "M", "L", "XL", "XXL"]
+  },
+  {
+    "id": "mens-008",
+    "title": "US Polo Assn Classic Pique Collar Polo Shirt - White",
+    "sku": "USP-POLO-PIQ-WHT",
+    "brand": "US POLO ASSN",
+    "category": "Shirts",
+    "price": 2499,
+    "originalPrice": 2999,
+    "stock": 50,
+    "status": "PUBLISHED",
+    "image": "https://assets.ajio.com/medias/sys_master/root/20240123/tBGd/65afe1468cdf1e0df5c6ece4/-473Wx593H-410456774-wht-MODEL.jpg",
+    "images": [
+      "https://assets.ajio.com/medias/sys_master/root/20240123/tBGd/65afe1468cdf1e0df5c6ece4/-473Wx593H-410456774-wht-MODEL.jpg",
+      "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?q=80&w=800&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1507679799987-c73779587ccf?q=80&w=800&auto=format&fit=crop"
+    ],
+    "description": "Premium 100% combed cotton crafted exclusively for SASSTY MENSWEAR.",
+    "details": [
+      "100% Certified High-Density Fabric",
+      "Tailored Fit for Men",
+      "Pre-shrunk & Color-Fast",
+      "Machine Wash Cold"
+    ],
+    "sizes": ["S", "M", "L", "XL", "XXL"]
+  },
+  {
+    "id": "mens-009",
+    "title": "US Polo Assn Slim Fit Oxford Cotton Shirt - Royal Navy",
+    "sku": "USP-SHIRT-OXF-NAV",
+    "brand": "US POLO ASSN",
+    "category": "Shirts",
+    "price": 2799,
+    "originalPrice": 3359,
+    "stock": 50,
+    "status": "PUBLISHED",
+    "image": "https://www.selectedhomme.in/cdn/shop/files/125414502_5_b20a0c0f-5765-47e3-a4c7-6a2915ca76d4.png?v=1753767624&width=1125",
+    "images": [
+      "https://www.selectedhomme.in/cdn/shop/files/125414502_5_b20a0c0f-5765-47e3-a4c7-6a2915ca76d4.png?v=1753767624&width=1125",
+      "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?q=80&w=800&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1507679799987-c73779587ccf?q=80&w=800&auto=format&fit=crop"
+    ],
+    "description": "Premium 100% combed cotton crafted exclusively for SASSTY MENSWEAR.",
+    "details": [
+      "100% Certified High-Density Fabric",
+      "Tailored Fit for Men",
+      "Pre-shrunk & Color-Fast",
+      "Machine Wash Cold"
+    ],
+    "sizes": ["S", "M", "L", "XL", "XXL"]
+  },
+  {
+    "id": "mens-010",
+    "title": "US Polo Assn Embroidered Logo Casual Shirt - Sky Blue",
+    "sku": "USP-SHIRT-CSL-SKY",
+    "brand": "US POLO ASSN",
+    "category": "Shirts",
+    "price": 2699,
+    "originalPrice": 3239,
+    "stock": 50,
+    "status": "PUBLISHED",
+    "image": "http://greenfibre.com/cdn/shop/files/O4TY_1.jpg?v=1776943115",
+    "images": [
+      "http://greenfibre.com/cdn/shop/files/O4TY_1.jpg?v=1776943115",
+      "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?q=80&w=800&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1507679799987-c73779587ccf?q=80&w=800&auto=format&fit=crop"
+    ],
+    "description": "Premium 100% combed cotton crafted exclusively for SASSTY MENSWEAR.",
+    "details": [
+      "100% Certified High-Density Fabric",
+      "Tailored Fit for Men",
+      "Pre-shrunk & Color-Fast",
+      "Machine Wash Cold"
+    ],
+    "sizes": ["S", "M", "L", "XL", "XXL"]
+  },
+  {
+    "id": "mens-011",
+    "title": "Pure French Linen Resort Shirt - Natural Sand",
+    "sku": "ATELIER-LINEN-SND",
+    "brand": "ATELIER SASSTY",
+    "category": "Shirts",
+    "price": 3299,
+    "originalPrice": 3959,
+    "stock": 50,
+    "status": "PUBLISHED",
+    "image": "https://www.rustorange.com/cdn/shop/files/41_5d2bfaa4-52e5-422e-b8aa-6fdce2031a58.jpg?v=1724486071",
+    "images": [
+      "https://www.rustorange.com/cdn/shop/files/41_5d2bfaa4-52e5-422e-b8aa-6fdce2031a58.jpg?v=1724486071",
+      "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?q=80&w=800&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1507679799987-c73779587ccf?q=80&w=800&auto=format&fit=crop"
+    ],
+    "description": "Premium 100% combed cotton crafted exclusively for SASSTY MENSWEAR.",
+    "details": [
+      "100% Certified High-Density Fabric",
+      "Tailored Fit for Men",
+      "Pre-shrunk & Color-Fast",
+      "Machine Wash Cold"
+    ],
+    "sizes": ["S", "M", "L", "XL", "XXL"]
+  },
+  {
+    "id": "mens-012",
+    "title": "Pure French Linen Monochromatic Shirt - Jet Black",
+    "sku": "ATELIER-LINEN-BLK",
+    "brand": "ATELIER SASSTY",
+    "category": "Shirts",
+    "price": 3499,
+    "originalPrice": 4199,
+    "stock": 50,
+    "status": "PUBLISHED",
+    "image": "https://wrogn.com/cdn/shop/files/WUSH5078W-D.webp?v=1747289236",
+    "images": [
+      "https://wrogn.com/cdn/shop/files/WUSH5078W-D.webp?v=1747289236",
+      "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?q=80&w=800&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1507679799987-c73779587ccf?q=80&w=800&auto=format&fit=crop"
+    ],
+    "description": "Premium 100% combed cotton crafted exclusively for SASSTY MENSWEAR.",
+    "details": [
+      "100% Certified High-Density Fabric",
+      "Tailored Fit for Men",
+      "Pre-shrunk & Color-Fast",
+      "Machine Wash Cold"
+    ],
+    "sizes": ["S", "M", "L", "XL", "XXL"]
+  },
+  {
+    "id": "mens-013",
+    "title": "Urban Baggie Fit Multi-Pocket Cargo Pants - Charcoal",
+    "sku": "SST-BAGGIE-CRG-CHR",
+    "brand": "SASSTY STREET",
+    "category": "Baggie Pants",
+    "price": 2999,
+    "originalPrice": 3599,
+    "stock": 50,
+    "status": "PUBLISHED",
+    "image": "https://cahoot.in/cdn/shop/files/CSMSSCR7358_1_1f1cc583-ccb6-4d54-938a-0f00c0d387e6.jpg?v=1756725498&width=800",
+    "images": [
+      "https://cahoot.in/cdn/shop/files/CSMSSCR7358_1_1f1cc583-ccb6-4d54-938a-0f00c0d387e6.jpg?v=1756725498&width=800",
+      "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?q=80&w=800&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1507679799987-c73779587ccf?q=80&w=800&auto=format&fit=crop"
+    ],
+    "description": "Premium 100% combed cotton crafted exclusively for SASSTY MENSWEAR.",
+    "details": [
+      "100% Certified High-Density Fabric",
+      "Tailored Fit for Men",
+      "Pre-shrunk & Color-Fast",
+      "Machine Wash Cold"
+    ],
+    "sizes": ["S", "M", "L", "XL", "XXL"]
+  },
+  {
+    "id": "mens-014",
+    "title": "Urban Baggie Fit Wide-Leg Denim Jeans - Raw Indigo",
+    "sku": "SST-BAGGIE-JNS-IND",
+    "brand": "SASSTY STREET",
+    "category": "Baggie Pants",
+    "price": 3299,
+    "originalPrice": 3959,
+    "stock": 50,
+    "status": "PUBLISHED",
+    "image": "https://bofrike.in/wp-content/uploads/2025/10/Raw-indigo-baggy-denim-jean.jpg",
+    "images": [
+      "https://bofrike.in/wp-content/uploads/2025/10/Raw-indigo-baggy-denim-jean.jpg",
+      "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?q=80&w=800&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1507679799987-c73779587ccf?q=80&w=800&auto=format&fit=crop"
+    ],
+    "description": "Premium 100% combed cotton crafted exclusively for SASSTY MENSWEAR.",
+    "details": [
+      "100% Certified High-Density Fabric",
+      "Tailored Fit for Men",
+      "Pre-shrunk & Color-Fast",
+      "Machine Wash Cold"
+    ],
+    "sizes": ["S", "M", "L", "XL", "XXL"]
+  },
+  {
+    "id": "mens-015",
+    "title": "Urban Loose Baggie Sweatpants - Washed Olive",
+    "sku": "SST-BAGGIE-SWT-OLV",
+    "brand": "SASSTY STREET",
+    "category": "Baggie Pants",
+    "price": 2499,
+    "originalPrice": 2999,
+    "stock": 50,
+    "status": "PUBLISHED",
+    "image": "http://98degreenorth.com/cdn/shop/files/mens-olive-fleece-trackpants-soft-brushed-warm-joggers-819.webp?v=1766556605",
+    "images": [
+      "http://98degreenorth.com/cdn/shop/files/mens-olive-fleece-trackpants-soft-brushed-warm-joggers-819.webp?v=1766556605",
+      "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?q=80&w=800&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1507679799987-c73779587ccf?q=80&w=800&auto=format&fit=crop"
+    ],
+    "description": "Premium 100% combed cotton crafted exclusively for SASSTY MENSWEAR.",
+    "details": [
+      "100% Certified High-Density Fabric",
+      "Tailored Fit for Men",
+      "Pre-shrunk & Color-Fast",
+      "Machine Wash Cold"
+    ],
+    "sizes": ["S", "M", "L", "XL", "XXL"]
+  },
+  {
+    "id": "mens-016",
+    "title": "Tailored Straight Fit Chino Trousers - Khaki Beige",
+    "sku": "SST-STRFIT-CHN-KHK",
+    "brand": "ATELIER SASSTY",
+    "category": "Straight Fit Pants",
+    "price": 2499,
+    "originalPrice": 2999,
+    "stock": 50,
+    "status": "PUBLISHED",
+    "image": "https://media.landmarkshops.in/cdn-cgi/image/h=730,w=540,q=85,fit=cover/max-new/1000011402161-Brown-KHAKI-1000011402161-25072022_01-2100.jpg",
+    "images": [
+      "https://media.landmarkshops.in/cdn-cgi/image/h=730,w=540,q=85,fit=cover/max-new/1000011402161-Brown-KHAKI-1000011402161-25072022_01-2100.jpg",
+      "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?q=80&w=800&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1507679799987-c73779587ccf?q=80&w=800&auto=format&fit=crop"
+    ],
+    "description": "Premium 100% combed cotton crafted exclusively for SASSTY MENSWEAR.",
+    "details": [
+      "100% Certified High-Density Fabric",
+      "Tailored Fit for Men",
+      "Pre-shrunk & Color-Fast",
+      "Machine Wash Cold"
+    ],
+    "sizes": ["S", "M", "L", "XL", "XXL"]
+  },
+  {
+    "id": "mens-017",
+    "title": "Tailored Straight Fit Chino Trousers - Midnight Navy",
+    "sku": "SST-STRFIT-CHN-NAV",
+    "brand": "ATELIER SASSTY",
+    "category": "Straight Fit Pants",
+    "price": 2499,
+    "originalPrice": 2999,
+    "stock": 50,
+    "status": "PUBLISHED",
+    "image": "https://assets.myntassets.com/h_1440,q_75,w_1080/v1/assets/images/2290968/2018/10/10/50c09894-c97f-4edd-8e44-5acdb35764cb1539154717627-Roadster-Men-Navy-Blue-Slim-Fit-Basic-Chinos-654153915471535-1.jpg",
+    "images": [
+      "https://assets.myntassets.com/h_1440,q_75,w_1080/v1/assets/images/2290968/2018/10/10/50c09894-c97f-4edd-8e44-5acdb35764cb1539154717627-Roadster-Men-Navy-Blue-Slim-Fit-Basic-Chinos-654153915471535-1.jpg",
+      "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?q=80&w=800&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1507679799987-c73779587ccf?q=80&w=800&auto=format&fit=crop"
+    ],
+    "description": "Premium 100% combed cotton crafted exclusively for SASSTY MENSWEAR.",
+    "details": [
+      "100% Certified High-Density Fabric",
+      "Tailored Fit for Men",
+      "Pre-shrunk & Color-Fast",
+      "Machine Wash Cold"
+    ],
+    "sizes": ["S", "M", "L", "XL", "XXL"]
+  },
+  {
+    "id": "mens-018",
+    "title": "Pleated Wide-Leg Italian Wool Trousers - Grey",
+    "sku": "SST-STRFIT-WOL-GRY",
+    "brand": "ATELIER SASSTY",
+    "category": "Straight Fit Pants",
+    "price": 3800,
+    "originalPrice": 4560,
+    "stock": 50,
+    "status": "PUBLISHED",
+    "image": "https://xcdn.next.co.uk/common/items/default/default/itemimages/3_4Ratio/product/lge/M32921s.jpg?im=Resize,width=750",
+    "images": [
+      "https://xcdn.next.co.uk/common/items/default/default/itemimages/3_4Ratio/product/lge/M32921s.jpg?im=Resize,width=750",
+      "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?q=80&w=800&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1507679799987-c73779587ccf?q=80&w=800&auto=format&fit=crop"
+    ],
+    "description": "Premium 100% combed cotton crafted exclusively for SASSTY MENSWEAR.",
+    "details": [
+      "100% Certified High-Density Fabric",
+      "Tailored Fit for Men",
+      "Pre-shrunk & Color-Fast",
+      "Machine Wash Cold"
+    ],
+    "sizes": ["S", "M", "L", "XL", "XXL"]
+  },
+  {
+    "id": "mens-019",
+    "title": "Japanese 14oz Raw Selvedge Straight Jeans - Dark Blue",
+    "sku": "NOM-SELVEDGE-STR-BLU",
+    "brand": "NOMAD TAILORS",
+    "category": "Denim",
+    "price": 4200,
+    "originalPrice": 5040,
+    "stock": 50,
+    "status": "PUBLISHED",
+    "image": "http://levi.in/cdn/shop/files/182981776_01_Styleshot.jpg?v=1767769973",
+    "images": [
+      "http://levi.in/cdn/shop/files/182981776_01_Styleshot.jpg?v=1767769973",
+      "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?q=80&w=800&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1507679799987-c73779587ccf?q=80&w=800&auto=format&fit=crop"
+    ],
+    "description": "Premium 100% combed cotton crafted exclusively for SASSTY MENSWEAR.",
+    "details": [
+      "100% Certified High-Density Fabric",
+      "Tailored Fit for Men",
+      "Pre-shrunk & Color-Fast",
+      "Machine Wash Cold"
+    ],
+    "sizes": ["S", "M", "L", "XL", "XXL"]
+  },
+  {
+    "id": "mens-020",
+    "title": "Vintage Washed Pullover Heavy Hoodie - Earth Brown",
+    "sku": "SST-HOD-400-BRN",
+    "brand": "SASSTY STREET",
+    "category": "Hoodies & Sweaters",
+    "price": 3499,
+    "originalPrice": 4199,
+    "stock": 50,
+    "status": "PUBLISHED",
+    "image": "https://image.hm.com/assets/hm/01/30/01301dcd95cec03a4231345e6efcf0e4f0b1abf9.jpg?imwidth=2160",
+    "images": [
+      "https://image.hm.com/assets/hm/01/30/01301dcd95cec03a4231345e6efcf0e4f0b1abf9.jpg?imwidth=2160",
+      "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?q=80&w=800&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1507679799987-c73779587ccf?q=80&w=800&auto=format&fit=crop"
+    ],
+    "description": "Premium 100% combed cotton crafted exclusively for SASSTY MENSWEAR.",
+    "details": [
+      "100% Certified High-Density Fabric",
+      "Tailored Fit for Men",
+      "Pre-shrunk & Color-Fast",
+      "Machine Wash Cold"
+    ],
+    "sizes": ["S", "M", "L", "XL", "XXL"]
+  },
+  {
+    "id": "mens-021",
+    "title": "450 GSM French Terry Oversized Hoodie - Heather Slate",
+    "sku": "SST-HOD-450-SLT",
+    "brand": "SASSTY STREET",
+    "category": "Hoodies & Sweaters",
+    "price": 3999,
+    "originalPrice": 4799,
+    "stock": 50,
+    "status": "PUBLISHED",
+    "image": "https://image.hm.com/assets/hm/a3/79/a3794797a2b6d5b93463784201a3e42b0dcb02be.jpg?imwidth=2160",
+    "images": [
+      "https://image.hm.com/assets/hm/a3/79/a3794797a2b6d5b93463784201a3e42b0dcb02be.jpg?imwidth=2160",
+      "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?q=80&w=800&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1507679799987-c73779587ccf?q=80&w=800&auto=format&fit=crop"
+    ],
+    "description": "Premium 100% combed cotton crafted exclusively for SASSTY MENSWEAR.",
+    "details": [
+      "100% Certified High-Density Fabric",
+      "Tailored Fit for Men",
+      "Pre-shrunk & Color-Fast",
+      "Machine Wash Cold"
+    ],
+    "sizes": ["S", "M", "L", "XL", "XXL"]
+  },
+  {
+    "id": "mens-022",
+    "title": "Organic Wool Knit Cardigan Sweater - Cream",
+    "sku": "ATELIER-KNT-CRM",
+    "brand": "ATELIER SASSTY",
+    "category": "Hoodies & Sweaters",
+    "price": 4200,
+    "originalPrice": 5040,
+    "stock": 50,
+    "status": "PUBLISHED",
+    "image": "https://media.landmarkshops.in/cdn-cgi/image/h=831,w=615,q=85,fit=cover/max-new/1000014340093-Beige-OFFWHITE-1000014340093_01-2100.jpg",
+    "images": [
+      "https://media.landmarkshops.in/cdn-cgi/image/h=831,w=615,q=85,fit=cover/max-new/1000014340093-Beige-OFFWHITE-1000014340093_01-2100.jpg",
+      "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?q=80&w=800&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1507679799987-c73779587ccf?q=80&w=800&auto=format&fit=crop"
+    ],
+    "description": "Premium 100% combed cotton crafted exclusively for SASSTY MENSWEAR.",
+    "details": [
+      "100% Certified High-Density Fabric",
+      "Tailored Fit for Men",
+      "Pre-shrunk & Color-Fast",
+      "Machine Wash Cold"
+    ],
+    "sizes": ["S", "M", "L", "XL", "XXL"]
+  },
+  {
+    "id": "mens-023",
+    "title": "Heavyweight Leather Biker Jacket - Matte Black",
+    "sku": "VAL-LTHR-JKT-BLK",
+    "brand": "VALENTINA MILANO",
+    "category": "Outerwear & Jackets",
+    "price": 8999,
+    "originalPrice": 10799,
+    "stock": 50,
+    "status": "PUBLISHED",
+    "image": "http://www.saintg.in/cdn/shop/files/Untitled-1_0005_Generative_Fill.jpg?v=1745314285",
+    "images": [
+      "http://www.saintg.in/cdn/shop/files/Untitled-1_0005_Generative_Fill.jpg?v=1745314285",
+      "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?q=80&w=800&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1507679799987-c73779587ccf?q=80&w=800&auto=format&fit=crop"
+    ],
+    "description": "Premium 100% combed cotton crafted exclusively for SASSTY MENSWEAR.",
+    "details": [
+      "100% Certified High-Density Fabric",
+      "Tailored Fit for Men",
+      "Pre-shrunk & Color-Fast",
+      "Machine Wash Cold"
+    ],
+    "sizes": ["S", "M", "L", "XL", "XXL"]
+  },
+  {
+    "id": "mens-024",
+    "title": "Structured Monogram Wool Tuxedo Blazer - Charcoal",
+    "sku": "ATELIER-TUX-CHR",
+    "brand": "ATELIER SASSTY",
+    "category": "Outerwear & Jackets",
+    "price": 12500,
+    "originalPrice": 15000,
+    "stock": 50,
+    "status": "PUBLISHED",
+    "image": "https://i.etsystatic.com/30129981/r/il/7de0d1/7364453208/il_570xN.7364453208_3n8z.jpg",
+    "images": [
+      "https://i.etsystatic.com/30129981/r/il/7de0d1/7364453208/il_570xN.7364453208_3n8z.jpg",
+      "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?q=80&w=800&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1507679799987-c73779587ccf?q=80&w=800&auto=format&fit=crop"
+    ],
+    "description": "Premium 100% combed cotton crafted exclusively for SASSTY MENSWEAR.",
+    "details": [
+      "100% Certified High-Density Fabric",
+      "Tailored Fit for Men",
+      "Pre-shrunk & Color-Fast",
+      "Machine Wash Cold"
+    ],
+    "sizes": ["S", "M", "L", "XL", "XXL"]
+  },
+  {
+    "id": "mens-025",
+    "title": "Double-Breasted Cashmere Overcoat - Camel Brown",
+    "sku": "ATELIER-OVC-CML",
+    "brand": "ATELIER SASSTY",
+    "category": "Outerwear & Jackets",
+    "price": 14999,
+    "originalPrice": 17999,
+    "stock": 50,
+    "status": "PUBLISHED",
+    "image": "https://cdn-ildmmeg.nitrocdn.com/HsBoHCElQfPSMjUNFwFaglHkPqsfelDP/assets/images/optimized/rev-b8a992c/hespokestyle.com/wp-content/uploads/2023/01/long-camel-overcoat-with-navy-chalk-stripe-flannel-suit-outfit-idea.jpg",
+    "images": [
+      "https://cdn-ildmmeg.nitrocdn.com/HsBoHCElQfPSMjUNFwFaglHkPqsfelDP/assets/images/optimized/rev-b8a992c/hespokestyle.com/wp-content/uploads/2023/01/long-camel-overcoat-with-navy-chalk-stripe-flannel-suit-outfit-idea.jpg",
+      "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?q=80&w=800&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1507679799987-c73779587ccf?q=80&w=800&auto=format&fit=crop"
+    ],
+    "description": "Premium 100% combed cotton crafted exclusively for SASSTY MENSWEAR.",
+    "details": [
+      "100% Certified High-Density Fabric",
+      "Tailored Fit for Men",
+      "Pre-shrunk & Color-Fast",
+      "Machine Wash Cold"
+    ],
+    "sizes": ["S", "M", "L", "XL", "XXL"]
+  },
+  {
+    "id": "mens-026",
+    "title": "Italian Calfskin Leather Chelsea Boots - Cognac Tan",
+    "sku": "VAL-BOOT-CGN",
+    "brand": "VALENTINA MILANO",
+    "category": "Footwear",
+    "price": 6499,
+    "originalPrice": 7799,
+    "stock": 50,
+    "status": "PUBLISHED",
+    "image": "https://pierrecardinindia.com/cdn/shop/files/124.jpg?v=1754395917&width=2000",
+    "images": [
+      "https://pierrecardinindia.com/cdn/shop/files/124.jpg?v=1754395917&width=2000",
+      "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?q=80&w=800&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1507679799987-c73779587ccf?q=80&w=800&auto=format&fit=crop"
+    ],
+    "description": "Premium 100% combed cotton crafted exclusively for SASSTY MENSWEAR.",
+    "details": [
+      "100% Certified High-Density Fabric",
+      "Tailored Fit for Men",
+      "Pre-shrunk & Color-Fast",
+      "Machine Wash Cold"
+    ],
+    "sizes": ["S", "M", "L", "XL", "XXL"]
+  },
+  {
+    "id": "mens-027",
+    "title": "Minimalist Low-Top Leather Streetwear Sneakers - White",
+    "sku": "SST-SNK-WHT",
+    "brand": "SASSTY STREET",
+    "category": "Footwear",
+    "price": 3800,
+    "originalPrice": 4560,
+    "stock": 50,
+    "status": "PUBLISHED",
+    "image": "https://rwproductimages.s3.ap-south-1.amazonaws.com/3532_3d.jpeg?v=8ed7a3c0",
+    "images": [
+      "https://rwproductimages.s3.ap-south-1.amazonaws.com/3532_3d.jpeg?v=8ed7a3c0",
+      "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?q=80&w=800&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1507679799987-c73779587ccf?q=80&w=800&auto=format&fit=crop"
+    ],
+    "description": "Premium 100% combed cotton crafted exclusively for SASSTY MENSWEAR.",
+    "details": [
+      "100% Certified High-Density Fabric",
+      "Tailored Fit for Men",
+      "Pre-shrunk & Color-Fast",
+      "Machine Wash Cold"
+    ],
+    "sizes": ["S", "M", "L", "XL", "XXL"]
+  },
+  {
+    "id": "mens-028",
+    "title": "Handcrafted Genuine Grain Leather Wallet - Espresso",
+    "sku": "HER-WLT-ESP",
+    "brand": "HERITAGE LEATHER",
+    "category": "Accessories",
+    "price": 1499,
+    "originalPrice": 1799,
+    "stock": 50,
+    "status": "PUBLISHED",
+    "image": "https://img.tatacliq.com/images/i27//437Wx649H/MP000000020140510_437Wx649H_202510130223041.jpeg",
+    "images": [
+      "https://img.tatacliq.com/images/i27//437Wx649H/MP000000020140510_437Wx649H_202510130223041.jpeg",
+      "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?q=80&w=800&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1507679799987-c73779587ccf?q=80&w=800&auto=format&fit=crop"
+    ],
+    "description": "Premium 100% combed cotton crafted exclusively for SASSTY MENSWEAR.",
+    "details": [
+      "100% Certified High-Density Fabric",
+      "Tailored Fit for Men",
+      "Pre-shrunk & Color-Fast",
+      "Machine Wash Cold"
+    ],
+    "sizes": ["S", "M", "L", "XL", "XXL"]
+  },
+  {
+    "id": "mens-029",
+    "title": "Full-Grain Italian Leather Reversible Dress Belt - Black/Tan",
+    "sku": "HER-BLT-BLK",
+    "brand": "HERITAGE LEATHER",
+    "category": "Accessories",
+    "price": 1899,
+    "originalPrice": 2279,
+    "stock": 50,
+    "status": "PUBLISHED",
+    "image": "https://teakwoodleathers.com/cdn/shop/products/T_BT_497_MR_BlBr_7_bd30f987-97e1-4c3a-b5ef-548529896cbf_1080x.jpg?v=1610457270",
+    "images": [
+      "https://teakwoodleathers.com/cdn/shop/products/T_BT_497_MR_BlBr_7_bd30f987-97e1-4c3a-b5ef-548529896cbf_1080x.jpg?v=1610457270",
+      "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?q=80&w=800&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1507679799987-c73779587ccf?q=80&w=800&auto=format&fit=crop"
+    ],
+    "description": "Premium 100% combed cotton crafted exclusively for SASSTY MENSWEAR.",
+    "details": [
+      "100% Certified High-Density Fabric",
+      "Tailored Fit for Men",
+      "Pre-shrunk & Color-Fast",
+      "Machine Wash Cold"
+    ],
+    "sizes": ["S", "M", "L", "XL", "XXL"]
+  },
+  {
+    "id": "mens-030",
+    "title": "Structured Monogram Canvas Duffle Travel Bag - Black",
+    "sku": "ATELIER-BAG-BLK",
+    "brand": "ATELIER SASSTY",
+    "category": "Accessories",
+    "price": 4999,
+    "originalPrice": 5999,
+    "stock": 50,
+    "status": "PUBLISHED",
+    "image": "https://www.okamiwolf.com/cdn/shop/files/01-Duffle-image-black.png?v=1743073831",
+    "images": [
+      "https://www.okamiwolf.com/cdn/shop/files/01-Duffle-image-black.png?v=1743073831",
+      "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?q=80&w=800&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1507679799987-c73779587ccf?q=80&w=800&auto=format&fit=crop"
+    ],
+    "description": "Premium 100% combed cotton crafted exclusively for SASSTY MENSWEAR.",
+    "details": [
+      "100% Certified High-Density Fabric",
+      "Tailored Fit for Men",
+      "Pre-shrunk & Color-Fast",
+      "Machine Wash Cold"
+    ],
+    "sizes": ["S", "M", "L", "XL", "XXL"]
+  }
+]

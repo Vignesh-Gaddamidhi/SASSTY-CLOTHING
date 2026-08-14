@@ -1,0 +1,38 @@
+[
+  {
+    "id": "qr-1786699169799",
+    "sku": "SST-TEE-2026-BLK-L",
+    "title": "320 GSM French Terry Drop Shoulder Tee",
+    "scanUrl": "http://localhost:3000/product/SST-TEE-2026-BLK-L",
+    "qrDataUrl": "https://api.qrserver.com/v1/create-qr-code/?size=300x300&data=http%3A%2F%2Flocalhost%3A3000%2Fproduct%2FSST-TEE-2026-BLK-L",
+    "brand": "SASSTY STREET",
+    "size": "L",
+    "color": "Obsidian Black",
+    "retailPrice": 2499,
+    "createdAt": "2026-08-14T09:19:29.799Z"
+  },
+  {
+    "id": "qr-001",
+    "sku": "SST-TEE-2026-BLK-M",
+    "title": "320 GSM French Terry Drop Shoulder Tee",
+    "scanUrl": "http://localhost:3000/product/SST-TEE-2026-BLK-M",
+    "qrDataUrl": "https://api.qrserver.com/v1/create-qr-code/?size=250x250&data=http%3A%2F%2Flocalhost%3A3000%2Fproduct%2FSST-TEE-2026-BLK-M",
+    "brand": "SASSTY STREET",
+    "size": "M",
+    "color": "Obsidian Black",
+    "retailPrice": 2499,
+    "createdAt": "2026-08-14T10:00:00.000Z"
+  },
+  {
+    "id": "qr-002",
+    "sku": "ATL-JCK-2026-SLT-L",
+    "title": "Atelier Tailored Trench Coat",
+    "scanUrl": "http://localhost:3000/product/ATL-JCK-2026-SLT-L",
+    "qrDataUrl": "https://api.qrserver.com/v1/create-qr-code/?size=250x250&data=http%3A%2F%2Flocalhost%3A3000%2Fproduct%2FATL-JCK-2026-SLT-L",
+    "brand": "ATELIER SASSTY",
+    "size": "L",
+    "color": "Charcoal Slate",
+    "retailPrice": 6999,
+    "createdAt": "2026-08-14T12:00:00.000Z"
+  }
+]

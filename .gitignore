@@ -1,0 +1,41 @@
+# Dependencies
+node_modules
+.pnpm-store
+
+# Next.js Build Outputs
+.next/
+out/
+
+# Express Build Outputs
+dist/
+
+# Environment Variables
+.env
+.env.local
+.env.production
+!.env.example
+
+# Database / Prisma
+packages/database/prisma/*.db
+packages/database/prisma/*.db-journal
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS Junk
+.DS_Store
+Thumbs.db
+
+# IDE Files
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+.idea
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?

@@ -1,0 +1,20 @@
+{
+  "common": {
+    "brandName": "सैस्टी लक्जरी परिधान",
+    "tagline": "हस्तनिर्मित उत्सवी रेशम और भव्य परिधान",
+    "switchLocale": "भाषा बदलें",
+    "exploreCollection": "संग्रह देखें"
+  },
+  "navigation": {
+    "home": "मुख्य पृष्ठ",
+    "threeDStudio": "3डी परिधान स्टूडियो",
+    "currencyForex": "मुद्रा विनिमय",
+    "i18nLocale": "अंतर्राष्ट्रीयकरण (i18n)"
+  },
+  "product": {
+    "kanjeevaramSaree": "कांजीवरम गोल्ड जरी सिल्क साड़ी",
+    "priceDisplay": "₹24,999 भारतीय रुपया",
+    "addToCart": "झोले में जोड़ें",
+    "freeDelivery": "मुफ्त वैश्विक डिलीवरी"
+  }
+}

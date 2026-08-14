@@ -1,0 +1,32 @@
+[
+  {
+    "id": "cust-1786699912424",
+    "fullName": "Walk-in Customer",
+    "email": "walkin@sassty.com",
+    "phone": "+91 96189 55691",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "tier": "SILVER",
+    "totalSpent": 12620,
+    "orderCount": 1,
+    "walletBalance": 0,
+    "rewardPoints": 126,
+    "joinedAt": "2026-08-14T09:31:52.424Z"
+  },
+  {
+    "id": "cust-1786688925178",
+    "fullName": "Vignesh Gaddamidhi",
+    "email": "vignesh@example.com",
+    "phone": "9618955691",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "tier": "SILVER",
+    "totalSpent": 3895,
+    "orderCount": 3,
+    "walletBalance": 0,
+    "rewardPoints": 0,
+    "lastOrderAt": "2026-08-14",
+    "joinedAt": "2026-08-14",
+    "tags": ["New Online Checkout Customer"]
+  }
+]

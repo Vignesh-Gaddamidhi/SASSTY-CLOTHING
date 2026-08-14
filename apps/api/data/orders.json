@@ -1,0 +1,269 @@
+[
+  {
+    "id": "SST-ORD-624773",
+    "orderId": "SST-ORD-624773",
+    "channel": "ONLINE_STOREFRONT",
+    "customerName": "Audit Test Client",
+    "customerEmail": "audit.1786717624733@sassty.com",
+    "customerPhone": "+91 96189 55691",
+    "shippingAddress": "Flat 501, SASSTY Towers, Road No. 36, Hyderabad, Telangana - 500033",
+    "items": [
+      {
+        "productId": "cat-1",
+        "sku": "SST-TEE-2026-BLK-L",
+        "title": "320 GSM French Terry Drop Shoulder Tee",
+        "price": 2499,
+        "quantity": 2,
+        "size": "L",
+        "color": "Obsidian Black",
+        "itemTotal": 4998
+      }
+    ],
+    "subtotal": 4998,
+    "gstTaxAmount": 900,
+    "discountCode": null,
+    "discountAmount": 0,
+    "totalAmount": 5898,
+    "paymentMethod": "UPI_QR",
+    "paymentStatus": "CAPTURED",
+    "gatewayTxId": "UTR-AUDIT-4733",
+    "status": "SHIPPED",
+    "inventoryLocked": true,
+    "fulfillmentStatus": "SHIPPED",
+    "timeline": [
+      {
+        "status": "PENDING",
+        "message": "Order payload captured via online checkout pipeline.",
+        "timestamp": "2026-08-14T14:27:04.773Z"
+      },
+      {
+        "status": "PROCESSING",
+        "previousStatus": "PENDING",
+        "note": "Payment verified via UTR settlement.",
+        "timestamp": "2026-08-14T14:27:04.780Z"
+      },
+      {
+        "status": "SHIPPED",
+        "message": "AWB SR-AWB-717022496 generated via Shiprocket (Xpressbees Air). Parcel handed to carrier.",
+        "timestamp": "2026-08-14T14:27:04.948Z"
+      },
+      {
+        "status": "RMA_REFUND_PROCESSED",
+        "message": "RMA #RMA-SST-625184 inspected. Condition: SELLABLE. Refund of ₹2499 issued via STORE_WALLET.",
+        "timestamp": "2026-08-14T14:27:05.247Z"
+      }
+    ],
+    "createdAt": "2026-08-14T14:27:04.773Z",
+    "assignedEmployee": "Ramesh Kumar (Zone A)",
+    "awbNumber": "SR-AWB-717022496",
+    "carrier": "Shiprocket (Xpressbees Air)",
+    "shippedAt": "2026-08-14T14:27:04.948Z"
+  },
+  {
+    "id": "SST-ORD-528713",
+    "orderId": "SST-ORD-528713",
+    "channel": "ONLINE_STOREFRONT",
+    "customerName": "Audit Test Client",
+    "customerEmail": "audit.1786717528710@sassty.com",
+    "customerPhone": "+91 96189 55691",
+    "shippingAddress": "Flat 501, SASSTY Towers, Road No. 36, Hyderabad, Telangana - 500033",
+    "items": [
+      {
+        "productId": "cat-1",
+        "sku": "SST-TEE-2026-BLK-L",
+        "title": "320 GSM French Terry Drop Shoulder Tee",
+        "price": 2499,
+        "quantity": 2,
+        "size": "L",
+        "color": "Obsidian Black",
+        "itemTotal": 4998
+      }
+    ],
+    "subtotal": 4998,
+    "gstTaxAmount": 900,
+    "discountCode": null,
+    "discountAmount": 0,
+    "totalAmount": 5898,
+    "paymentMethod": "UPI_QR",
+    "paymentStatus": "CAPTURED",
+    "gatewayTxId": "UTR-AUDIT-8710",
+    "status": "SHIPPED",
+    "inventoryLocked": true,
+    "fulfillmentStatus": "SHIPPED",
+    "timeline": [
+      {
+        "status": "PENDING",
+        "message": "Order payload captured via online checkout pipeline.",
+        "timestamp": "2026-08-14T14:25:28.713Z"
+      },
+      {
+        "status": "PROCESSING",
+        "previousStatus": "PENDING",
+        "note": "Payment verified via UTR settlement.",
+        "timestamp": "2026-08-14T14:25:28.717Z"
+      },
+      {
+        "status": "SHIPPED",
+        "message": "AWB SR-AWB-346337511 generated via Shiprocket (Xpressbees Air). Parcel handed to carrier.",
+        "timestamp": "2026-08-14T14:25:28.736Z"
+      },
+      {
+        "status": "RMA_REFUND_PROCESSED",
+        "message": "RMA #RMA-SST-529028 inspected. Condition: SELLABLE. Refund of ₹2499 issued via STORE_WALLET.",
+        "timestamp": "2026-08-14T14:25:29.047Z"
+      }
+    ],
+    "createdAt": "2026-08-14T14:25:28.713Z",
+    "assignedEmployee": "Ramesh Kumar (Zone A)",
+    "awbNumber": "SR-AWB-346337511",
+    "carrier": "Shiprocket (Xpressbees Air)",
+    "shippedAt": "2026-08-14T14:25:28.736Z"
+  },
+  {
+    "id": "SST-POS-912411",
+    "orderId": "SST-POS-912411",
+    "channel": "PHYSICAL_POS_TERMINAL",
+    "customerName": "Walk-in Customer",
+    "customerEmail": "walkin@sassty.com",
+    "customerPhone": "+91 96189 55691",
+    "shippingAddress": "Instore Counter Pickup / Direct Checkout",
+    "items": [
+      {
+        "productId": "mens-003",
+        "title": "320 GSM Heavyweight Drop Shoulder Tee - Off White",
+        "price": 1499,
+        "quantity": 1,
+        "size": "L",
+        "lineTotal": 1499
+      },
+      {
+        "productId": "mens-004",
+        "title": "Minimalist Acid Wash Street Oversized Tee - Charcoal",
+        "price": 1699,
+        "quantity": 1,
+        "size": "L",
+        "lineTotal": 1699
+      },
+      {
+        "productId": "mens-012",
+        "title": "Pure French Linen Monochromatic Shirt - Jet Black",
+        "price": 3499,
+        "quantity": 1,
+        "size": "L",
+        "lineTotal": 3499
+      },
+      {
+        "productId": "mens-026",
+        "title": "Italian Calfskin Leather Chelsea Boots - Cognac Tan",
+        "price": 6499,
+        "quantity": 1,
+        "size": "L",
+        "lineTotal": 6499
+      },
+      {
+        "productId": "mens-028",
+        "title": "Handcrafted Genuine Grain Leather Wallet - Espresso",
+        "price": 1499,
+        "quantity": 1,
+        "size": "L",
+        "lineTotal": 1499
+      }
+    ],
+    "subtotal": 14695,
+    "discountType": "FLAT",
+    "discountValue": 4000,
+    "discountAmount": 4000,
+    "gstTaxAmount": 1925,
+    "totalAmount": 12620,
+    "paymentMethod": "CASH",
+    "paymentStatus": "CAPTURED",
+    "cashReceived": 4000,
+    "changeDue": 0,
+    "gatewayTxId": "POS-CASH-2415",
+    "status": "SHIPPED",
+    "fulfillmentStatus": "SHIPPED",
+    "terminalNotes": "Counter Checkout",
+    "createdAt": "2026-08-14T09:31:52.415Z",
+    "assignedEmployee": "Ramesh Kumar (Zone A)",
+    "awbNumber": "SR-AWB-471441290",
+    "carrier": "Shiprocket (Xpressbees Air)",
+    "shippedAt": "2026-08-14T09:45:07.020Z",
+    "timeline": [
+      {
+        "status": "SHIPPED",
+        "message": "AWB SR-AWB-471441290 generated via Shiprocket (Xpressbees Air). Parcel handed to carrier.",
+        "timestamp": "2026-08-14T09:45:07.020Z"
+      },
+      {
+        "id": "evt-1786700898301",
+        "status": "SHIPPED",
+        "actor": "Store Manager",
+        "message": "hi",
+        "timestamp": "2026-08-14T09:48:18.299Z",
+        "metadata": {}
+      }
+    ]
+  },
+  {
+    "id": "SST-ORD-829887",
+    "customerName": "Vignesh Gaddamidhi",
+    "customerEmail": "vignesh@example.com",
+    "customerPhone": "9618955691",
+    "shippingAddress": "Flat 402, Jubilee Hills",
+    "totalAmount": 3893,
+    "paymentMethod": "COD",
+    "gatewayTxId": "COD-9888",
+    "status": "CONFIRMED",
+    "createdAt": "2026-08-14T06:43:49.929Z",
+    "items": [
+      {
+        "id": "mens-011",
+        "title": "Pure French Linen Resort Shirt - Natural Sand",
+        "price": 3299,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "SST-ORD-638986",
+    "customerName": "Vignesh Gaddamidhi",
+    "customerEmail": "vignesh08743303@gmail.com",
+    "customerPhone": "9618955691",
+    "shippingAddress": "Jogipet",
+    "totalAmount": 1,
+    "paymentMethod": "COD",
+    "gatewayTxId": "COD-8987",
+    "status": "PROCESSING",
+    "createdAt": "2026-08-14T06:40:39.193Z",
+    "items": [
+      {
+        "id": "mens-001",
+        "title": "320 GSM Heavyweight Drop Shoulder Tee - Washed Black",
+        "price": 1,
+        "quantity": 1
+      }
+    ],
+    "fulfillmentStatus": "PICKING_ASSIGNED",
+    "assignedEmployee": "Suresh Verma (Zone B - Outerwear)"
+  },
+  {
+    "id": "SST-ORD-925100",
+    "customerName": "Vignesh Gaddamidhi",
+    "customerEmail": "vignesh@example.com",
+    "customerPhone": "9618955691",
+    "shippingAddress": "Flat 402, Jubilee Hills",
+    "totalAmount": 1,
+    "paymentMethod": "COD",
+    "gatewayTxId": "COD-5114",
+    "status": "CONFIRMED",
+    "createdAt": "2026-08-14T06:28:45.179Z",
+    "items": [
+      {
+        "id": "mens-001",
+        "title": "320 GSM Heavyweight Drop Shoulder Tee - Washed Black",
+        "price": 1,
+        "quantity": 1
+      }
+    ]
+  }
+]

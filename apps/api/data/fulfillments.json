@@ -1,0 +1,131 @@
+[
+  {
+    "id": "ful-1786717624885",
+    "orderId": "SST-ORD-624773",
+    "assignedEmployee": "Ramesh Kumar (Zone A)",
+    "warehouseCode": "WH-HYD-CENTRAL",
+    "status": "PICKING",
+    "pickingList": [
+      {
+        "sku": "SST-TEE-2026-BLK-L",
+        "title": "320 GSM French Terry Drop Shoulder Tee",
+        "qty": 2,
+        "shelfLocation": "ZONE-A-2",
+        "picked": false
+      }
+    ],
+    "packingSlipCode": "PS-SST-ORD-624773",
+    "notes": "Standard Dispatch Priority",
+    "createdAt": "2026-08-14T14:27:04.885Z"
+  },
+  {
+    "id": "ful-1786717528723",
+    "orderId": "SST-ORD-528713",
+    "assignedEmployee": "Ramesh Kumar (Zone A)",
+    "warehouseCode": "WH-HYD-CENTRAL",
+    "status": "PICKING",
+    "pickingList": [
+      {
+        "sku": "SST-TEE-2026-BLK-L",
+        "title": "320 GSM French Terry Drop Shoulder Tee",
+        "qty": 2,
+        "shelfLocation": "ZONE-A-2",
+        "picked": false
+      }
+    ],
+    "packingSlipCode": "PS-SST-ORD-528713",
+    "notes": "Standard Dispatch Priority",
+    "createdAt": "2026-08-14T14:25:28.723Z"
+  },
+  {
+    "id": "ful-1786700556808",
+    "orderId": "SST-POS-912411",
+    "assignedEmployee": "Ramesh Kumar (Zone A)",
+    "warehouseCode": "WH-HYD-CENTRAL",
+    "status": "PICKING",
+    "pickingList": [
+      {
+        "sku": "mens-003",
+        "title": "320 GSM Heavyweight Drop Shoulder Tee - Off White",
+        "qty": 1,
+        "shelfLocation": "ZONE-A-2",
+        "picked": false
+      },
+      {
+        "sku": "mens-004",
+        "title": "Minimalist Acid Wash Street Oversized Tee - Charcoal",
+        "qty": 1,
+        "shelfLocation": "ZONE-B-4",
+        "picked": false
+      },
+      {
+        "sku": "mens-012",
+        "title": "Pure French Linen Monochromatic Shirt - Jet Black",
+        "qty": 1,
+        "shelfLocation": "ZONE-C-6",
+        "picked": false
+      },
+      {
+        "sku": "mens-026",
+        "title": "Italian Calfskin Leather Chelsea Boots - Cognac Tan",
+        "qty": 1,
+        "shelfLocation": "ZONE-A-8",
+        "picked": false
+      },
+      {
+        "sku": "mens-028",
+        "title": "Handcrafted Genuine Grain Leather Wallet - Espresso",
+        "qty": 1,
+        "shelfLocation": "ZONE-B-10",
+        "picked": false
+      }
+    ],
+    "packingSlipCode": "PS-SST-POS-912411",
+    "notes": "Standard Dispatch Priority",
+    "createdAt": "2026-08-14T09:42:36.808Z"
+  },
+  {
+    "id": "ful-1786700422779",
+    "orderId": "SST-ORD-638986",
+    "assignedEmployee": "Suresh Verma (Zone B - Outerwear)",
+    "warehouseCode": "WH-HYD-CENTRAL",
+    "status": "PICKING",
+    "pickingList": [
+      {
+        "sku": "SKU-1",
+        "title": "320 GSM Heavyweight Drop Shoulder Tee - Washed Black",
+        "qty": 1,
+        "shelfLocation": "ZONE-A-2",
+        "picked": false
+      }
+    ],
+    "packingSlipCode": "PS-SST-ORD-638986",
+    "notes": "Standard Dispatch Priority",
+    "createdAt": "2026-08-14T09:40:22.779Z"
+  },
+  {
+    "id": "ful-101",
+    "orderId": "SST-ORD-100201",
+    "assignedEmployee": "Ramesh Kumar (Zone A - Shelf 04)",
+    "status": "PICKING",
+    "warehouseCode": "WH-HYD-CENTRAL",
+    "pickingList": [
+      {
+        "sku": "SST-TEE-2026-BLK-M",
+        "title": "320 GSM French Terry Tee",
+        "qty": 2,
+        "shelfLocation": "A3-04",
+        "picked": true
+      },
+      {
+        "sku": "SST-CRG-SS26-TAN-L",
+        "title": "Tactical Cargo Trousers",
+        "qty": 1,
+        "shelfLocation": "B1-12",
+        "picked": false
+      }
+    ],
+    "packingSlipCode": "PS-SST-100201",
+    "createdAt": "2026-08-14T09:30:00.000Z"
+  }
+]

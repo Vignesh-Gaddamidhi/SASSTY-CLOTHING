@@ -1,0 +1,85 @@
+[
+  {
+    "id": "rma-1786717625184",
+    "rmaNumber": "RMA-SST-625184",
+    "orderId": "SST-ORD-624773",
+    "customerName": "Audit Test Client",
+    "customerEmail": "audit.1786717624733@sassty.com",
+    "requestType": "RETURN_FOR_REFUND",
+    "reason": "Fit / Size Too Large",
+    "items": [
+      {
+        "sku": "SST-TEE-2026-BLK-L",
+        "title": "320 GSM French Terry Tee",
+        "quantity": 1,
+        "size": "L"
+      }
+    ],
+    "requestedExchangeSize": null,
+    "damageProofUrls": [],
+    "pickupAddress": "Flat 501, SASSTY Towers, Jubilee Hills, Hyderabad",
+    "status": "RECEIVED",
+    "reverseAwb": "SR-REV-625184",
+    "refundAmount": 2499,
+    "refundStatus": "REFUNDED",
+    "createdAt": "2026-08-14T14:27:05.184Z",
+    "itemCondition": "SELLABLE",
+    "refundDestination": "STORE_WALLET",
+    "refundRecordId": "RFD-625241"
+  },
+  {
+    "id": "rma-1786717529028",
+    "rmaNumber": "RMA-SST-529028",
+    "orderId": "SST-ORD-528713",
+    "customerName": "Audit Test Client",
+    "customerEmail": "audit.1786717528710@sassty.com",
+    "requestType": "RETURN_FOR_REFUND",
+    "reason": "Fit / Size Too Large",
+    "items": [
+      {
+        "sku": "SST-TEE-2026-BLK-L",
+        "title": "320 GSM French Terry Tee",
+        "quantity": 1,
+        "size": "L"
+      }
+    ],
+    "requestedExchangeSize": null,
+    "damageProofUrls": [],
+    "pickupAddress": "Flat 501, SASSTY Towers, Jubilee Hills, Hyderabad",
+    "status": "RECEIVED",
+    "reverseAwb": "SR-REV-529028",
+    "refundAmount": 2499,
+    "refundStatus": "REFUNDED",
+    "createdAt": "2026-08-14T14:25:29.028Z",
+    "itemCondition": "SELLABLE",
+    "refundDestination": "STORE_WALLET",
+    "refundRecordId": "RFD-529043"
+  },
+  {
+    "id": "rma-8001",
+    "rmaNumber": "RMA-SST-8001",
+    "orderId": "SST-ORD-100201",
+    "customerName": "Vignesh Gaddamidhi",
+    "customerEmail": "vignesh@example.com",
+    "requestType": "RETURN_FOR_REFUND",
+    "reason": "Fit / Size Too Large",
+    "items": [
+      {
+        "sku": "SST-TEE-2026-BLK-M",
+        "title": "320 GSM French Terry Tee",
+        "qty": 1,
+        "size": "M"
+      }
+    ],
+    "requestedExchangeSize": null,
+    "damageProofUrls": ["https://images.unsplash.com/photo-1521572267360-ee0c2909d518?w=800&q=80"],
+    "pickupAddress": "Flat 402, Jubilee Hills, Hyderabad, Telangana - 500033",
+    "status": "REJECTED",
+    "reverseAwb": "SR-REV-440192",
+    "refundAmount": 2499,
+    "refundStatus": "PENDING_INSPECTION",
+    "createdAt": "2026-08-14T14:20:43.449Z",
+    "adminNotes": "Status updated to REJECTED",
+    "updatedAt": "2026-08-14T14:20:57.620Z"
+  }
+]

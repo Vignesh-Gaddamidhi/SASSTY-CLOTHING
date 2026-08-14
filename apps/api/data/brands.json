@@ -1,0 +1,16 @@
+[
+  {
+    "id": "brd-1",
+    "name": "ATELIER SASSTY",
+    "slug": "atelier-sassty",
+    "logo": "https://images.unsplash.com/photo-1507679799987-c73779587ccf?q=80&w=200",
+    "status": "ACTIVE"
+  },
+  {
+    "id": "brd-2",
+    "name": "SASSTY STREET",
+    "slug": "sassty-street",
+    "logo": "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?q=80&w=200",
+    "status": "ACTIVE"
+  }
+]

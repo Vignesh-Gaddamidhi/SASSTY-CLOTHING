@@ -1,0 +1,6 @@
+
+> @sassty/database@0.1.0 build C:\Users\dell\SASSTY-CLOTHING\packages\database
+> tsc
+
+src/client.ts(1,10): error TS2305: Module '"@prisma/client"' has no exported member 'PrismaClient'.
+ ELIFECYCLE  Command failed with exit code 2.

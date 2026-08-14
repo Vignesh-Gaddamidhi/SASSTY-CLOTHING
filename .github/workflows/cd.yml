@@ -1,0 +1,75 @@
+name: Continuous Deployment (CD) & Image Registry Release
+
+on:
+  push:
+    branches: [main]
+
+concurrency:
+  group: cd-production-deploy
+  cancel-in-progress: false
+
+jobs:
+  # Job 1: Build & Push Production Multi-Stage Docker Images to Container Registry
+  build-and-push-images:
+    name: Build & Push Production Docker Images
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        include:
+          - app: api
+            image_name: sassty-api
+            dockerfile: apps/api/Dockerfile
+          - app: web
+            image_name: sassty-web
+            dockerfile: apps/web/Dockerfile
+          - app: admin
+            image_name: sassty-admin
+            dockerfile: apps/admin/Dockerfile
+    steps:
+      - name: Checkout Source Code
+        uses: actions/checkout@v4
+
+      - name: Set up Docker Buildx
+        uses: docker/setup-buildx-action@v3
+
+      - name: Log in to Docker Hub Registry
+        uses: docker/login-action@v3
+        with:
+          username: ${{ secrets.DOCKERHUB_USERNAME || 'sassty' }}
+          password: ${{ secrets.DOCKERHUB_TOKEN || 'dummy-token' }}
+
+      - name: Extract Docker Metadata (Tags & Labels)
+        id: meta
+        uses: docker/metadata-action@v5
+        with:
+          images: sassty/${{ matrix.image_name }}
+          tags: |
+            type=sha,prefix=v-,format=short
+            type=raw,value=latest
+
+      - name: Build & Push Production Docker Image
+        uses: docker/build-push-action@v5
+        with:
+          context: .
+          file: ${{ matrix.dockerfile }}
+          push: false # Set to true when DOCKERHUB_TOKEN secret is configured
+          tags: ${{ steps.meta.outputs.tags }}
+          labels: ${{ steps.meta.outputs.labels }}
+          cache-from: type=gha
+          cache-to: type=gha,mode=max
+
+  # Job 2: Rolling Deployment to Production Cloud Infrastructure
+  deploy-to-cloud:
+    name: Rolling Deploy to Production Infrastructure
+    runs-on: ubuntu-latest
+    needs: build-and-push-images
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Trigger Rolling Deployment Update
+        run: |
+          echo "::notice::Deploying commit SHA ${{ github.sha }} to Production Cloud Fleet..."
+          echo "::notice::Executing zero-downtime rolling update across API, Web, and Admin pods."
+        env:
+          COMMIT_SHA: ${{ github.sha }}

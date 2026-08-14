@@ -1,0 +1,35 @@
+[
+  {
+    "id": "col-1786698152608",
+    "title": "Winter Luxury Capsule '26",
+    "slug": "winter-luxury",
+    "description": "Curated SASSTY Menswear Capsule Collection.",
+    "heroBanner": "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=1200&q=80",
+    "featuredCount": 0,
+    "isFeatured": true,
+    "rules": "Category equals 'Drop Shoulder Tees'",
+    "createdAt": "2026-08-14T09:02:32.608Z"
+  },
+  {
+    "id": "col-101",
+    "title": "Summer Drops '26",
+    "slug": "summer-drops",
+    "description": "Breathable 320 GSM drop-shoulder tees and linen resort shirts designed for warm-weather street luxury.",
+    "heroBanner": "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=1200&q=80",
+    "featuredCount": 12,
+    "isFeatured": true,
+    "rules": "Category equals 'Drop Shoulder Tees' or 'Shirts'",
+    "createdAt": "2026-08-01T10:00:00.000Z"
+  },
+  {
+    "id": "col-102",
+    "title": "Streetwear Essentials",
+    "slug": "streetwear-essentials",
+    "description": "Tactical multi-pocket cargo trousers, 450 GSM fleece hoodies, and raw selvedge denim silhouettes.",
+    "heroBanner": "https://images.unsplash.com/photo-1509631179647-0177331693ae?w=1200&q=80",
+    "featuredCount": 8,
+    "isFeatured": true,
+    "rules": "Tag contains 'Streetwear' or 'Heavyweight'",
+    "createdAt": "2026-08-05T12:30:00.000Z"
+  }
+]

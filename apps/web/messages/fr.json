@@ -1,0 +1,20 @@
+{
+  "common": {
+    "brandName": "SASSTY HAUTE COUTURE",
+    "tagline": "Soie Artisanale Festive et Élégance Couture",
+    "switchLocale": "Changer la Langue",
+    "exploreCollection": "Découvrir la Collection"
+  },
+  "navigation": {
+    "home": "Accueil",
+    "threeDStudio": "Studio 3D Vêtements",
+    "currencyForex": "Devises & Change",
+    "i18nLocale": "Localisation i18n"
+  },
+  "product": {
+    "kanjeevaramSaree": "Sari en Soie Kanjeevaram Fil d'Or Zari",
+    "priceDisplay": "278,50 € EUR",
+    "addToCart": "Ajouter au Panier",
+    "freeDelivery": "Livraison Internationale Offerte"
+  }
+}

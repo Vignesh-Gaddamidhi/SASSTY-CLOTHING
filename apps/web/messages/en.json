@@ -1,0 +1,20 @@
+{
+  "common": {
+    "brandName": "SASSTY LUXURY COUTURE",
+    "tagline": "Handcrafted Festive Silk & Couture Elegance",
+    "switchLocale": "Switch Language",
+    "exploreCollection": "Explore Collection"
+  },
+  "navigation": {
+    "home": "Home",
+    "threeDStudio": "3D Garment Studio",
+    "currencyForex": "Multi-Currency & Forex",
+    "i18nLocale": "i18n Localization"
+  },
+  "product": {
+    "kanjeevaramSaree": "Kanjeevaram Gold Zari Silk Saree",
+    "priceDisplay": "₹24,999 INR",
+    "addToCart": "Add to Luxury Bag",
+    "freeDelivery": "Complimentary Global Delivery"
+  }
+}

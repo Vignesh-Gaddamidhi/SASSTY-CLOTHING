@@ -1,0 +1,50 @@
+[
+  {
+    "id": "sku-1786699030488",
+    "masterSku": "SST-TEE-SS26",
+    "variantSku": "SST-TEE-SS26-BLK-L",
+    "title": "320 GSM French Terry Drop Shoulder Tee (BLK / L)",
+    "brandCode": "SST",
+    "categoryCode": "TEE",
+    "seasonCode": "SS26",
+    "barcodeType": "EAN-13",
+    "barcodeNumber": "8909985511674",
+    "stockOnHand": 50,
+    "reorderPoint": 10,
+    "unitCostInr": 850,
+    "retailPriceInr": 2499,
+    "createdAt": "2026-08-14T09:17:10.488Z"
+  },
+  {
+    "id": "sku-001",
+    "masterSku": "SST-TEE-2026",
+    "variantSku": "SST-TEE-2026-BLK-M",
+    "title": "320 GSM French Terry Tee (Obsidian Black / M)",
+    "brandCode": "SST",
+    "categoryCode": "TEE",
+    "seasonCode": "SS26",
+    "barcodeType": "EAN-13",
+    "barcodeNumber": "8901234567891",
+    "stockOnHand": 45,
+    "reorderPoint": 10,
+    "unitCostInr": 850,
+    "retailPriceInr": 2499,
+    "createdAt": "2026-08-10T10:00:00.000Z"
+  },
+  {
+    "id": "sku-002",
+    "masterSku": "ATL-JCK-2026",
+    "variantSku": "ATL-JCK-2026-SLT-L",
+    "title": "Atelier Tailored Trench Coat (Charcoal Slate / L)",
+    "brandCode": "ATL",
+    "categoryCode": "JCK",
+    "seasonCode": "FW26",
+    "barcodeType": "EAN-13",
+    "barcodeNumber": "8909876543214",
+    "stockOnHand": 18,
+    "reorderPoint": 5,
+    "unitCostInr": 2400,
+    "retailPriceInr": 6999,
+    "createdAt": "2026-08-12T14:20:00.000Z"
+  }
+]
