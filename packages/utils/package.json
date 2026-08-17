@@ -1,17 +1,14 @@
 {
   "name": "@sassty/utils",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "private": true,
   "main": "./src/index.ts",
   "types": "./src/index.ts",
   "scripts": {
+    "build": "tsc",
     "lint": "tsc --noEmit"
   },
   "devDependencies": {
-    "@types/qrcode": "^1.5.6",
-    "typescript": "^5.4.0"
-  },
-  "dependencies": {
-    "qrcode": "^1.5.4"
+    "typescript": "^5.4.5"
   }
 }

@@ -1,62 +1,30 @@
-﻿"use client";
+import React from "react";
+import { Sparkles, ShoppingBag, ShieldCheck } from "lucide-react";
 
-import React, { useState, useEffect } from "react";
-import { Hero } from "@/components/hero";
-import { BrandCarousel } from "@/components/brand-carousel";
-import { CategoryShowcase } from "@/components/category-showcase";
-import { FeaturedProducts } from "@/components/featured-products";
-import SmartSizeWidget from "@/components/SmartSizeWidget";
-import CompleteTheLookSection from "@/components/CompleteTheLookSection";
-import RecommendedForYouFeed from "@/components/RecommendedForYouFeed";
-import { PromoBannerGrid } from "@/components/promo-banner-grid";
-import { CtaVip } from "@/components/cta-vip";
-
-export default function HomePage() {
-  const [latestProductId, setLatestProductId] = useState<string>("mens-001");
-
-  useEffect(() => {
-    const fetchLatestCatalogItem = async () => {
-      try {
-        const res = await fetch("http://localhost:4001/api/catalog/all", { cache: "no-store" });
-        const json = await res.json();
-        if (json.success && Array.isArray(json.data) && json.data.length > 0) {
-          // Use the most recently created or published product ID
-          setLatestProductId(json.data[0].id);
-        }
-      } catch (err) {
-        console.error("Failed to fetch dynamic catalog for homepage widgets:", err);
-      }
-    };
-
-    fetchLatestCatalogItem();
-  }, []);
-
+export default function StorefrontHomePage() {
   return (
-    <div className="w-full relative overflow-x-hidden bg-white text-slate-900">
-      {/* Hero Banner & Brand Partners */}
-      <Hero />
-      <BrandCarousel />
+    <main className="min-h-screen flex flex-col items-center justify-center p-8 bg-white text-black font-sans">
+      <div className="max-w-2xl text-center space-y-6">
+        <div className="inline-flex items-center space-x-2 px-4 py-1.5 rounded-full border border-black/10 bg-neutral-50 text-xs font-mono font-bold uppercase tracking-widest text-[#D4AF37]">
+          <Sparkles className="h-3.5 w-3.5" />
+          <span>PORT 3000 • CUSTOMER STOREFRONT</span>
+        </div>
 
-      {/* Category Showcase Grid */}
-      <CategoryShowcase />
+        <h1 className="text-4xl sm:text-6xl font-serif font-bold tracking-tight uppercase">
+          SASSTY MENSWEAR
+        </h1>
 
-      {/* Live Catalog Featured Products (Connected to Port 4001 API) */}
-      <FeaturedProducts />
+        <p className="text-sm sm:text-base text-neutral-600 font-sans max-w-md mx-auto">
+          High-Luxury French Terry Drop-Shoulder Tees & Atelier Tailoring.
+        </p>
 
-      {/* Complete The Look Outfit Bundle & AI Smart Size Recommender (Dynamically Linked to Latest API Data) */}
-      <div className="container mx-auto px-4 sm:px-8 max-w-6xl space-y-10 py-10">
-        <CompleteTheLookSection productId={latestProductId} />
-        <SmartSizeWidget productId={latestProductId} />
+        <div className="pt-4 flex items-center justify-center gap-4">
+          <div className="px-6 py-3 bg-black text-[#D4AF37] font-bold text-xs uppercase tracking-widest rounded-2xl flex items-center gap-2 border border-black shadow-lg">
+            <ShoppingBag className="h-4 w-4" />
+            <span>Storefront Active</span>
+          </div>
+        </div>
       </div>
-
-      {/* Tailored AI Recommendations Feed */}
-      <div className="container mx-auto px-4 sm:px-8 max-w-6xl py-6">
-        <RecommendedForYouFeed />
-      </div>
-
-      {/* Promotional Banners & VIP Membership CTA */}
-      <PromoBannerGrid />
-      <CtaVip />
-    </div>
+    </main>
   );
 }

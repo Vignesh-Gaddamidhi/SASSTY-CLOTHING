@@ -1,16 +1,7 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   reactStrictMode: true,
-  swcMinify: true,
-  transpilePackages: ["@sassty/ui", "@sassty/types", "@sassty/utils"],
-  images: {
-    remotePatterns: [
-      {
-        protocol: "https",
-        hostname: "**",
-      },
-    ],
-  },
+  transpilePackages: ["@sassty/types", "@sassty/config", "@sassty/ui", "@sassty/utils"]
 };
 
 export default nextConfig;

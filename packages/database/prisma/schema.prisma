@@ -3,8 +3,9 @@ generator client {
 }
 
 datasource db {
-  provider = "postgresql"
-  url      = env("DATABASE_URL")
+  provider  = "postgresql"
+  url       = env("DATABASE_URL")
+  directUrl = env("DIRECT_URL")
 }
 
 enum Role {
@@ -1601,7 +1602,7 @@ model BlogPost {
 model FaqItem {
   id        String   @id @default(uuid())
   tenantId  String
-  category  String   @default("General") // e.g. "Shipping", "Returns", "Sizing"
+  category  String   @default("General")
   question  String
   answer    String   @db.Text
   position  Int      @default(0)
@@ -1615,19 +1616,18 @@ model FaqItem {
   @@map("faq_items")
 }
 
-// Phase 14 Universal Notification System Models
 model NotificationLog {
   id           String             @id @default(uuid())
   tenantId     String
   userId       String?
-  recipient    String             // Email address, Phone number, or Chat ID
+  recipient    String
   channel      NotificationChannel
   type         NotificationType   @default(TRANSACTIONAL)
-  templateCode String             // e.g., "ORDER_CONFIRMED", "SHIPMENT_DISPATCHED", "FLASH_SALE_ALERT"
+  templateCode String
   subject      String?
   bodyText     String             @db.Text
   status       NotificationStatus @default(QUEUED)
-  providerUsed String             // e.g. "RESEND", "TWILIO", "WHATSAPP_CLOUD", "TELEGRAM_BOT"
+  providerUsed String
   externalMsgId String?
   errorMessage String?
   metadata     Json?
@@ -1646,10 +1646,10 @@ model NotificationProviderConfig {
   id          String              @id @default(uuid())
   tenantId    String
   channel     NotificationChannel
-  providerName String             // e.g., "RESEND", "SENDGRID", "TWILIO", "FAST2SMS", "WHATSAPP_CLOUD", "TELEGRAM_BOT"
+  providerName String
   apiKey      String?
   apiSecret   String?
-  senderId    String?             // Sender Email or SMS DLT Sender ID
+  senderId    String?
   webhookUrl  String?
   isPrimary   Boolean             @default(true)
   isEnabled   Boolean             @default(true)
